@@ -77,7 +77,7 @@ The public version must not be used to publish phone numbers, email addresses, i
 
 ## Technical author
 
-**Guillermo Barbeito** — Computer Engineer focused on IT Support, Product Support and Technical Operations.
+**Guillermo Barbeito** — IT support, product support and technical operations professional.
 
 - GitHub: https://github.com/JRRGUILLE-bit
 - LinkedIn: https://www.linkedin.com/in/guillermo-barbeito-040632340/
