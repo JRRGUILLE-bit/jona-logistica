@@ -77,7 +77,7 @@ La versión pública no debe utilizarse para publicar teléfonos, correos, docum
 
 ## Autor técnico
 
-**Guillermo Barbeito** — Ingeniero en Informática con foco en IT Support, Product Support y Technical Operations.
+**Guillermo Barbeito** — Profesional de soporte IT, soporte de producto y operaciones técnicas.
 
 - GitHub: https://github.com/JRRGUILLE-bit
 - LinkedIn: https://www.linkedin.com/in/guillermo-barbeito-040632340/
